@@ -1,0 +1,19 @@
+{
+	"$schema": "../schema/game.schema.json",
+	"slug": "rookie-pool",
+	"name": "Rookie Pool",
+	"creator": "dijedont",
+	"genre": "Story & sim",
+	"link": {
+		"type": "play",
+		"url": "https://rookie-pool.pages.dev/"
+	},
+	"post": "2128930959852515767",
+	"likes": 0,
+	"model": "OpenAI Codex",
+	"cover": "rookie-pool.webp",
+	"summary": {
+		"en": "Play 3D American 8-ball or snooker against the computer, share a table on one screen, or call your pocket in a three-shot challenge."
+	},
+	"added": "2026-12-04"
+}
